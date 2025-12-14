@@ -40,7 +40,7 @@
         
         <Grid x:Name="GamePanel"
               Visibility="Collapsed"
-              d:Visibility="Visible">
+              d:Visibility="Collapsed">
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="7*"/>
                 <ColumnDefinition Width="3*"/>

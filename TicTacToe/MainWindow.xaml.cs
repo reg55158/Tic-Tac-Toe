@@ -12,6 +12,7 @@ namespace TicTacToe
         private string winner;
         private int xWins = 0;
         private int oWins = 0;
+
         public MainWindow()
         {
             InitializeComponent();
@@ -39,11 +40,13 @@ namespace TicTacToe
                     MessageBox.Show($"{winner} wins!");
                     gameOver = true;
                     UpdateScore(winner);
+                    ClearBoard();
                 }
                 else if (moveCount ==9)
                 {
                     MessageBox.Show("Draw!");
                     gameOver = true;
+                    ClearBoard();
                 }
 
             }
@@ -111,6 +114,7 @@ namespace TicTacToe
 
         private void PVE_Click(object sender, EventArgs e)
         {
+            /*
             Grid MainMenuPnl = MainMenuPanel;
             Grid GamePnl = GamePanel;
 
@@ -118,6 +122,7 @@ namespace TicTacToe
             GamePnl.Visibility = Visibility.Visible;
 
             //CPU Logic
+            */
         }
 
         private void Quit_Click(object sender, EventArgs e)
