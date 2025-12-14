@@ -9,6 +9,9 @@ namespace TicTacToe
         private string currentPlayer = "X";
         private int moveCount = 0;
         private bool gameOver = false;
+        private string winner;
+        private int xWins = 0;
+        private int oWins = 0;
         public MainWindow()
         {
             InitializeComponent();
@@ -30,11 +33,12 @@ namespace TicTacToe
             if (moveCount < 5) return;
             else 
             {
-                string winner = CheckWinner();
+                winner = CheckWinner();
                 if (winner != null)
                 {
                     MessageBox.Show($"{winner} wins!");
                     gameOver = true;
+                    UpdateScore(winner);
                 }
                 else if (moveCount ==9)
                 {
@@ -128,6 +132,20 @@ namespace TicTacToe
 
             MainMenuPanel.Visibility = Visibility.Visible;
             GamePnl.Visibility = Visibility.Collapsed;
+        }
+
+        private void UpdateScore(string winner)
+        {
+            if (winner == "X")
+            {
+                xWins++;
+                XWinsText.Text = $"X Wins: {xWins}";
+            }
+            else if (winner == "O")
+            {
+                oWins++;
+                OWinsText.Text = $"O Wins: {oWins}";
+            }
         }
     }
 }

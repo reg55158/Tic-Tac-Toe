@@ -69,6 +69,19 @@
             </UniformGrid>
 
             <StackPanel Grid.Column="1"
+                        Margin="20">
+                <StackPanel.Resources>
+                    <Style TargetType="TextBlock">
+                        <Setter Property="FontSize" Value="28"/>
+                    </Style>
+                </StackPanel.Resources>
+                <TextBlock x:Name="XWinsText" Text="X Wins:">
+                </TextBlock>
+                <TextBlock x:Name="OWinsText" Text="O Wins:">
+                </TextBlock>
+
+            </StackPanel>
+            <StackPanel Grid.Column="1"
                         Margin="20, 0, 20, 20"
                         VerticalAlignment="Bottom">
                 <StackPanel.Resources>
